@@ -566,3 +566,7 @@ a.card.person:hover .cimg img{transform:none}
 .redbox p{margin:0 0 10px}
 .redbox .red-list{margin:0;padding-left:18px;columns:2;column-gap:24px}
 @media (max-width:640px){.redbox .red-list{columns:1}}
+/* portada: una sola foto */
+.heroimgs.one{display:block;height:430px}
+.heroimgs.one .visual{height:100%;border-radius:140px 140px 14px 14px}
+@media (max-width:860px){.heroimgs.one{height:300px}.heroimgs.one .visual{border-radius:80px 80px 12px 12px}}
