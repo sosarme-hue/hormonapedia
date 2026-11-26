@@ -557,3 +557,12 @@ a.card.person:hover .cimg img{transform:none}
 .ficha img{max-height:460px;object-fit:contain;object-position:50% 50%;background:#f1efeb;cursor:zoom-in}
 .prose figure img.zoomable,.tlimg img.zoomable{cursor:zoom-in}
 @media (max-width:860px){.ficha img{max-height:420px}}
+/* enlaces a webs hermanas */
+.redbox{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:14px;padding:16px 20px;margin:26px 0}
+.redbox.fa{border-left-color:var(--gold)}
+.redbox .red-ey{margin:0;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.redbox.fa .red-ey{color:var(--gold)}
+.prose .redbox h2.red-h{margin:4px 0 6px;font-size:1.25rem;border:0;padding:0}
+.redbox p{margin:0 0 10px}
+.redbox .red-list{margin:0;padding-left:18px;columns:2;column-gap:24px}
+@media (max-width:640px){.redbox .red-list{columns:1}}
