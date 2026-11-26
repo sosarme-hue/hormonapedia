@@ -270,8 +270,9 @@
   var close = function () { box.hidden = true; document.documentElement.classList.remove("lbox-on"); if (last) last.focus(); };
   var open = function (im) {
     last = im; bi.src = im.currentSrc || im.src; bi.alt = im.alt;
-    var fc = im.closest("figure") && im.closest("figure").querySelector("figcaption");
-    bc.innerHTML = fc ? fc.innerHTML : (im.alt || ""); bc.hidden = !bc.innerHTML;
+    var fc = (im.closest("figure") && im.closest("figure").querySelector("figcaption")) || (im.closest(".ficha") && im.closest(".ficha").querySelector(".fcred"));
+    var nm = im.closest(".ficha") && im.closest(".ficha").querySelector("h4");
+    bc.innerHTML = (nm ? "<strong>" + nm.textContent + "</strong><br>" : "") + (fc ? fc.innerHTML : (im.alt || "")); bc.hidden = !bc.innerHTML;
     box.hidden = false; document.documentElement.classList.add("lbox-on"); bx.focus();
   };
   imgs.forEach(function (im) {

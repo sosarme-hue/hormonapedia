@@ -550,3 +550,10 @@ sup.cite a:hover{text-decoration:underline}
 @media (prefers-reduced-motion:reduce){.heroimgs .layer{animation:none}}
 .heroimgs .layer span{animation:fadein .6s .5s ease both}
 @media (prefers-reduced-motion:reduce){.heroimgs .layer span{animation:none}}
+/* personajes: fotos enteras, sin recortar */
+.card.person .cimg{height:240px;background:#f1efeb}
+.card.person .cimg img{object-fit:contain;object-position:50% 50%;background:#f1efeb}
+a.card.person:hover .cimg img{transform:none}
+.ficha img{max-height:460px;object-fit:contain;object-position:50% 50%;background:#f1efeb;cursor:zoom-in}
+.prose figure img.zoomable,.tlimg img.zoomable{cursor:zoom-in}
+@media (max-width:860px){.ficha img{max-height:420px}}
