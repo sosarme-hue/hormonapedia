@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hormonapedia.com/sitemap.xml
