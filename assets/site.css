@@ -570,3 +570,18 @@ a.card.person:hover .cimg img{transform:none}
 .heroimgs.one{display:block;height:430px}
 .heroimgs.one .visual{height:100%;border-radius:140px 140px 14px 14px}
 @media (max-width:860px){.heroimgs.one{height:300px}.heroimgs.one .visual{border-radius:80px 80px 12px 12px}}
+/* Resumen inicial de las fichas */
+.resumen{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:14px;padding:14px 20px 8px;margin:0 0 22px}
+.resumen .res-ey{font:700 11.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+.resumen dl{margin:0;display:grid;grid-template-columns:150px 1fr;gap:0 14px}
+.resumen dt{font:700 14px var(--sans);padding:8px 0;border-top:1px solid var(--line)}
+.resumen dd{margin:0;padding:8px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.5}
+.resumen dt:first-of-type,.resumen dd:first-of-type{border-top:0}
+@media (max-width:600px){.resumen dl{grid-template-columns:1fr}.resumen dd{border-top:0;padding-top:0}}
+.box li.all{list-style:none;margin:8px 0 0 -18px;font-weight:600}
+/* Botón de idioma cuando la edición inglesa aún no existe */
+.lang.prep{font-size:12.5px}
+@media (max-width:700px){.lang.prep .prep-t{display:none}}
+/* Las animaciones de aparición nunca deben ocultar contenido */
+@media (prefers-reduced-motion:reduce){.rv-on .rv{opacity:1!important;transform:none!important;transition:none!important}}
+@media print{.rv-on .rv{opacity:1!important;transform:none!important}}
